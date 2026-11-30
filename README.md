@@ -62,6 +62,8 @@ Because Wokwi does not natively simulate full Raspberry Pi Linux boards or optic
 | **IR Sensor 2 OUT** | Pin 13 (`GPIO 27`) | Exit Signal |
 
 ---
+## Wokwi Stimulation
+https://chiyaa5.github.io/IoT-Vehicle-Speed-Monitor/
 
 ## Repository Structure
 
