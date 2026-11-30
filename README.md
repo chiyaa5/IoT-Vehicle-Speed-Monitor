@@ -8,7 +8,6 @@ An IoT-based vehicle speed monitoring system built with **Raspberry Pi (Pico W /
 
 * **GitHub Pages Live Embed:** https://chiyaa5.github.io/IoT-Vehicle-Speed-Monitor/
 
-*(Update the placeholder links above with your saved Wokwi project ID, GitHub username/repository name, and ThingSpeak channel ID.)*
 
 ---
 
