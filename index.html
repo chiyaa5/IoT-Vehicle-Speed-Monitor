@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IoT Vehicle Speed Monitor — Wokwi Simulation</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 24px 16px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+      max-width: 960px;
+    }
+    header h1 {
+      font-size: 1.75rem;
+      color: #38bdf8;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 0.95rem;
+      color: #94a3b8;
+    }
+    .sim-wrapper {
+      width: 100%;
+      max-width: 1000px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    }
+    .sim-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px;
+      background: #020617;
+      border-bottom: 1px solid #334155;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+    }
+    .sim-toolbar span strong {
+      color: #22c55e;
+    }
+    iframe {
+      width: 100%;
+      height: 620px;
+      border: none;
+      display: block;
+    }
+    .instructions {
+      margin-top: 16px;
+      max-width: 1000px;
+      width: 100%;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      line-height: 1.6;
+    }
+    .instructions strong {
+      color: #38bdf8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>IoT Vehicle Speed Monitor</h1>
+    <p>Raspberry Pi Pico W + Dual Entry/Exit Sensors + ThingSpeak Cloud Telemetry</p>
+  </header>
+
+  <div class="sim-wrapper">
+    <div class="sim-toolbar">
+      <span><strong>● Live Simulation</strong> (Wokwi MicroPython Pico W)</span>
+      <span>Sensor Spacing: 20.0 cm</span>
+    </div>
+    <!-- Replace YOUR_WOKWI_PROJECT_ID below with the numeric ID from your saved Wokwi project URL -->
+    <iframe
+      src="https://wokwi.com/projects/482081136034327553"
+      title="IoT Vehicle Speed Monitor Wokwi Simulation"
+      allow="fullscreen">
+    </iframe>
+  </div>
+
+  <div class="instructions">
+    <strong>How to Run:</strong> Click the green <strong>Play (▶)</strong> button inside the simulator, wait for <code>WiFi Connected!</code> in the Serial Monitor, then click the <strong>Left Button (Sensor 1)</strong> followed by the <strong>Right Button (Sensor 2)</strong> to calculate vehicle speed (km/h) and push telemetry to ThingSpeak.
+  </div>
+
+</body>
+</html>
