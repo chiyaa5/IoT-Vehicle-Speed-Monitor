@@ -7,7 +7,7 @@ An IoT-based vehicle speed monitoring system built with **Raspberry Pi (Pico W /
 ## Live Simulation & Demo
 
 * **Interactive Wokwi Simulation:** [Open Live Simulation on Wokwi](https://wokwi.com/projects/YOUR_WOKWI_PROJECT_ID)
-* **GitHub Pages Live Embed:** `https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/`
+* **GitHub Pages Live Embed:** https://chiyaa5.github.io/IoT-Vehicle-Speed-Monitor/
 * **ThingSpeak Cloud Channel:** [View Speed Telemetry Chart](https://thingspeak.com/channels/YOUR_CHANNEL_ID)
 
 *(Update the placeholder links above with your saved Wokwi project ID, GitHub username/repository name, and ThingSpeak channel ID.)*
@@ -62,8 +62,6 @@ Because Wokwi does not natively simulate full Raspberry Pi Linux boards or optic
 | **IR Sensor 2 OUT** | Pin 13 (`GPIO 27`) | Exit Signal |
 
 ---
-## Wokwi Stimulation
-https://chiyaa5.github.io/IoT-Vehicle-Speed-Monitor/
 
 ## Repository Structure
 
